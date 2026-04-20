@@ -15,10 +15,10 @@ const Seat = memo(({ seat, isSelected, onSelect, onHover, isHeatmap }: SeatProps
   const getFillColor = () => {
     if (isSelected) return 'var(--seat-selected)';
     if (isHeatmap) {
-      if (priceTier >= 300) return '#ef4444'; // Red (Expensive)
-      if (priceTier >= 150) return '#f97316'; // Orange
-      if (priceTier >= 80) return '#eab308'; // Yellow
-      return '#3b82f6'; // Blue (Cheap)
+      if (priceTier >= 400) return '#ef4444'; // Red (Elite)
+      if (priceTier >= 350) return '#f97316'; // Orange (Premium)
+      if (priceTier >= 300) return '#eab308'; // Yellow (Standard)
+      return '#d946ef'; // Magenta (Economy) - Distinct from Cyan
     }
     switch (status) {
       case 'available': return 'var(--seat-available)';

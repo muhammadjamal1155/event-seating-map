@@ -64,10 +64,10 @@ const SeatingMap = memo(({ venue, selectedSeats, onSeatSelect, onSeatHover, isHe
               </div>
               {isHeatmap ? (
                 <>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: '#ef4444' }}/> $300+ </div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: '#f97316' }}/> $150 - $299 </div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: '#eab308' }}/> $80 - $149 </div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: '#3b82f6' }}/> &lt; $80 </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: '#ef4444' }}/> $400+ </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: '#f97316' }}/> $350 - $399 </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: '#eab308' }}/> $300 - $349 </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: '#d946ef' }}/> &lt; $300 </div>
                 </>
               ) : (
                 <>
@@ -77,6 +77,8 @@ const SeatingMap = memo(({ venue, selectedSeats, onSeatSelect, onSeatHover, isHe
                   <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: 'var(--seat-held)', border: '1px solid rgba(0,0,0,0.3)' }}/> Held </div>
                 </>
               )}
+              <div style={{ height: '1px', background: 'var(--color-border)', margin: '4px 0' }} />
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: 'var(--seat-selected)', boxShadow: '0 0 10px var(--seat-selected)' }}/> Selected </div>
             </div>
 
             <TransformComponent wrapperStyle={{ width: '100%', height: '100%' }}>

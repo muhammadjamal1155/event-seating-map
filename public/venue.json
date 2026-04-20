@@ -24,7 +24,7 @@
               "x": 3400.44,
               "y": 4952.97,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S2",
@@ -40,7 +40,7 @@
               "x": 3406.22,
               "y": 4901.31,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S4",
@@ -64,7 +64,7 @@
               "x": 3426.16,
               "y": 4827.66,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S7",
@@ -80,7 +80,7 @@
               "x": 3442.16,
               "y": 4781.76,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S9",
@@ -88,7 +88,7 @@
               "x": 3452.22,
               "y": 4755.72,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S10",
@@ -96,7 +96,7 @@
               "x": 3463.44,
               "y": 4735.54,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S11",
@@ -120,7 +120,7 @@
               "x": 3500.41,
               "y": 4667.97,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S14",
@@ -128,7 +128,7 @@
               "x": 3512.33,
               "y": 4649.13,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S15",
@@ -136,7 +136,7 @@
               "x": 3530.2,
               "y": 4628.34,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S16",
@@ -144,7 +144,7 @@
               "x": 3543.03,
               "y": 4610.57,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S17",
@@ -152,7 +152,7 @@
               "x": 3562.25,
               "y": 4589.78,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S18",
@@ -160,7 +160,7 @@
               "x": 3578.98,
               "y": 4572.47,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S19",
@@ -176,7 +176,7 @@
               "x": 3615.5,
               "y": 4536.97,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S21",
@@ -184,7 +184,7 @@
               "x": 3637.14,
               "y": 4524.13,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S22",
@@ -192,7 +192,7 @@
               "x": 3654.89,
               "y": 4507.72,
               "priceTier": 440,
-              "status": "available"
+              "status": "held"
             },
             {
               "id": "A-R1-S23",

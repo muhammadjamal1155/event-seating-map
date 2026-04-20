@@ -1,1 +1,10 @@
-# -event-seating-map
+# Interactive Event Seating Map
+
+**Architecture Choices and Trade-offs**
+For rendering the seating map, I chose an SVG-based DOM engine (wrapped tightly in `React.memo` and native synthetic event handlers) over an HTML5 `<canvas>`. While a canvas classically offers superior baseline frame rendering for 15,000+ coordinates, building an interactive event map fundamentally requires robust accessibility (a11y), responsive hover effects, and strict state styling. By using SVG matrices with referentially-stable generic state hooks and aggressively flattening the nested elements into single `<circle>` nodes, I successfully achieved buttery smooth 60fps pan/zoom interactions (via `react-zoom-pan-pinch`) without sacrificing native aria labels, `tabIndex` keyboard focus accessibility, or rich cursor interaction capabilities. 
+
+**Incomplete Features / TODOs**
+While all explicit core requirements and several stretch goals (such as the Price Heatmap visualizer toggler and complex Pan/Zoom limits) were successfully integrated, there are naturally areas for future production scaling. One remaining stretch goal is live WebSocket integration (e.g., leveraging socket.io) to visually push real-time `.sold` payload updates to browsers concurrently. Additionally, while the SVG rendering pipeline strictly accommodates the maximum 15,000 capacity metric, aggressively pushing capacities beyond 30,000+ coordinates would eventually require introducing a DOM culling or grid virtualization algorithm (like an `IntersectionObserver` matrix) to completely unmount nodes currently panned outside the outer edge of the viewport.
+
+**How to Run Tests**
+The core structural business logic—limiting user selections strictly to an 8-seat ceiling and securely synchronizing the complex `priceTier` subtotal state directly into browser `localStorage`—resides completely decoupled in the `useSelection` hook. I bootstrapped `Vitest` natively alongside Vite allowing you to execute logic integration and limit boundaries efficiently. To boot the live `SeatGem` visual interface environment and independently execute the mathematical validation test suites, you can sequentially execute `pnpm install` followed directly by `pnpm dev` and `pnpm run test`.

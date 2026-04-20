@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react';
 import type { Venue, Seat } from './types';
 import SeatingMap from './components/SeatingMap';
 import SummaryPanel from './components/SummaryPanel';
+import Toast from './components/Toast';
 import { useSelection } from './hooks/useSelection';
 import { Ticket, MapPin } from 'lucide-react';
 import './index.css'; 
@@ -10,7 +11,7 @@ function App() {
   const [venue, setVenue] = useState<Venue | null>(null);
   const [hoveredSeat, setHoveredSeat] = useState<Seat | null>(null);
   const [isHeatmap, setIsHeatmap] = useState(false);
-  const { selectedSeats, toggleSeat, totalCost } = useSelection();
+  const { selectedSeats, toggleSeat, totalCost, error, clearError } = useSelection();
 
   useEffect(() => {
     fetch('/venue.json')
@@ -77,6 +78,9 @@ function App() {
         hoveredSeat={hoveredSeat} 
         totalCost={totalCost} 
       />
+
+      {/* Notifications */}
+      <Toast message={error} onClose={clearError} />
     </div>
   );
 }

@@ -44,6 +44,41 @@ const SeatingMap = memo(({ venue, selectedSeats, onSeatSelect, onSeatHover, isHe
               <button aria-label="Reset Bounds" onClick={() => resetTransform()} style={controlBtnStyle} title="Reset"><Maximize size={20} /></button>
             </div>
 
+            {/* Legend */}
+            <div className="glass" style={{
+              position: 'absolute',
+              top: '2rem',
+              left: '2rem',
+              padding: '1rem 1.25rem',
+              borderRadius: '12px',
+              zIndex: 30,
+              display: 'flex',
+              flexDirection: 'column',
+              gap: '0.75rem',
+              fontSize: '0.85rem',
+              color: 'var(--color-text)',
+              minWidth: '150px'
+            }}>
+              <div style={{ fontWeight: 800, textTransform: 'uppercase', letterSpacing: '1px', fontSize: '0.75rem', color: 'var(--color-text-muted)' }}>
+                {isHeatmap ? 'Price Heatmap' : 'Seat Status'}
+              </div>
+              {isHeatmap ? (
+                <>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: '#ef4444' }}/> $300+ </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: '#f97316' }}/> $150 - $299 </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: '#eab308' }}/> $80 - $149 </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: '#3b82f6' }}/> &lt; $80 </div>
+                </>
+              ) : (
+                <>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: 'var(--seat-available)', border: '1px solid rgba(0,0,0,0.3)' }}/> Available </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: 'var(--seat-reserved)', border: '1px solid rgba(0,0,0,0.3)' }}/> Reserved </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: 'var(--seat-sold)', border: '1px solid rgba(0,0,0,0.3)' }}/> Sold </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}><div style={{ width: 14, height: 14, borderRadius: '50%', background: 'var(--seat-held)', border: '1px solid rgba(0,0,0,0.3)' }}/> Held </div>
+                </>
+              )}
+            </div>
+
             <TransformComponent wrapperStyle={{ width: '100%', height: '100%' }}>
               <svg
                 width="100%"
